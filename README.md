@@ -39,4 +39,5 @@ Each calendar day is marked 1 if any supplied trip includes it, otherwise 0. The
 
 ## License
 
-No license has been selected yet. The repository owner should choose a license before distributing the project as open source.
+This project is licensed under the MIT License. See the
+[LICENSE](LICENSE) file for details.
