@@ -37,6 +37,9 @@ The bundled dates are fictional examples. Keep personal travel files in `private
 
 Each calendar day is marked 1 if any supplied trip includes it, otherwise 0. The rolling sum includes the current day and preceding 179 days. Supply all relevant short-stay history; omitted stays are treated as days outside Schengen. This is a planning aid, not an official determination of entry eligibility. Visa and residence-permit exceptions are not modeled.
 
+## Output
+![Running this in a linux terminal window will produce a line graph in a separate window along with trip information in the terminal window.](images/schengen-90-180-calculator.png)
+
 ## License
 
 This project is licensed under the MIT License. See the
